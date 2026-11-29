@@ -21,7 +21,7 @@ jobs:
       pages: read
     env:
       # Set the repository variable ARMADA_BASE_PATH to "/" to use a custom domain.
-      NEXT_PUBLIC_BASE_PATH: ${{ vars.ARMADA_BASE_PATH || '/Armada' }}
+      NEXT_PUBLIC_BASE_PATH: ${{ vars.ARMADA_BASE_PATH || '/ArMAdA' }}
     steps:
       - name: Checkout
         uses: actions/checkout@v6
