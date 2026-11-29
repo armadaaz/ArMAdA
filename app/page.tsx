@@ -393,7 +393,7 @@ export default function Home() {
             <div className="group border border-zinc-200 p-8 transition hover:border-zinc-400">
               <div className="relative h-56 overflow-hidden bg-zinc-100">
                 <Image
-                  src={withBasePath("/images/main/carpet.jpg")}
+                  src={withBasePath("/images/main/carpet.JPG")}
                   alt={t.products.carpet}
                   fill
                   sizes="(max-width: 767px) calc(100vw - 112px), (max-width: 1279px) calc((100vw - 288px) / 3), 346px"
